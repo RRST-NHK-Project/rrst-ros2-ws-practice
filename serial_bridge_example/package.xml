@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>serial_bridge_example</name>
+  <version>0.0.0</version>
+  <description>
+    serial_bridge (esp32_serial_bridge など) を外部ノードから制御するC++サンプル集。
+    雛形 teleop_tools/src/Serial_Bridge_Host.cpp をもとに、サーボ・MD・ソレノイド(TR)を
+    PS4コントローラーで動かす例と、エンコーダの値を受信する例を収録する
+    (common パッケージの PacketController を使用)。
+  </description>
+  <maintainer email="tashikou1682@gmail.com">dev</maintainer>
+  <license>MIT</license>
+  <url type="repository">https://github.com/RRST-NHK-Project/serial_bridge</url>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclcpp</depend>
+  <depend>std_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>common</depend>
+
+  <exec_depend>joy</exec_depend>
+
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
