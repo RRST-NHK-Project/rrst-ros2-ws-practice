@@ -21,14 +21,14 @@ ctrlPkt.setServo(SERVO2, 90);
 // TR5をONにする
 ctrlPkt.setTR(TR5, true);
 
-// 直接data_にアクセスしてMD1を書き換え
+// 直接data_にアクセスしてMD1を書き換え（範囲チェックなし。読み取り用に使う）
 ctrlPkt.data_[MD1] = 50;
 
-// operator[]を使ってSERVO1を書き換え
+// operator[]を使ってSERVO1を書き換え（範囲チェックなし。読み取り用に使う）
 ctrlPkt[SERVO1] = 120;
 
-// 送信用配列を取得
-auto sendArray = ctrlPkt.toArray();
+// 送信用配列を取得（std_msgs::msg::Int16MultiArray の data にそのまま代入できる）
+std::vector<int16_t> sendData = ctrlPkt.toVector();
 */
 
 #pragma once

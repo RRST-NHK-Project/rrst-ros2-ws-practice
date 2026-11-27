@@ -44,14 +44,14 @@ public:
         | data[n] | 詳細 | 範囲 |
         | ---- | ---- | ---- |
         | data[0] | debug | 0 or 1 |
-        | data[1] | MD1 | -100 ~ 100 |
-        | data[2] | MD2 | -100 ~ 100 |
-        | data[3] | MD3 | -100 ~ 100 |
-        | data[4] | MD4 | -100 ~ 100 |
-        | data[5] | MD5 | -100 ~ 100 |
-        | data[6] | MD6 | -100 ~ 100 |
-        | data[7] | MD7 | -100 ~ 100 |
-        | data[8] | MD8 | -100 ~ 100 |
+        | data[1] | MD1 | -255 ~ 255 |
+        | data[2] | MD2 | -255 ~ 255 |
+        | data[3] | MD3 | -255 ~ 255 |
+        | data[4] | MD4 | -255 ~ 255 |
+        | data[5] | MD5 | -255 ~ 255 |
+        | data[6] | MD6 | -255 ~ 255 |
+        | data[7] | MD7 | -255 ~ 255 |
+        | data[8] | MD8 | -255 ~ 255 |
         | data[9] | Servo1 | 0 ~ 270 |
         | data[10] | Servo2 | 0 ~ 270 |
         | data[11] | Servo3 | 0 ~ 270 |
@@ -67,7 +67,7 @@ public:
         | data[21] | TR5 | 0 or 1|
         | data[22] | TR6 | 0 or 1|
         | data[23] | TR7 | 0 or 1|
-        | data[24] | TR8 | 0 or 1|
+        (TR8 はない。DATA_SIZE = 24 なので data[0]~data[23]、TR は TR1~TR7 の7個)
         */
 
         // joyノードのSubscribe
