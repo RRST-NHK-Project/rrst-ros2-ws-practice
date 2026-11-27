@@ -1,6 +1,11 @@
 // マイコンへ送信する配列data_へ安全にアクセスするためのライブラリ
 
 // ===== 使用例コメント =====
+// 雛形 Serial_Bridge_Host.cpp に組み込んで動かす完成例は serial_bridge_example パッケージにある
+//   servo_example.cpp    : setServo（左スティックで SERVO1）
+//   md_example.cpp       : setMD（左スティックで MD1）
+//   solenoid_example.cpp : setTR（○ボタンで TR1）
+//   encoder_example.cpp  : 受信（serial_rx の ENC1 を表示）
 /*
 // 変数宣言（PacketController のインスタンス）
 PacketController ctrlPkt;

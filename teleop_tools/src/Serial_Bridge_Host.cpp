@@ -1,5 +1,5 @@
 /*
-Serial_Bridgeノードのホスト側プログラム
+Serial_Bridgeノードのホスト側プログラム（使用例：serial_bridge_example パッケージ）
 Copyright (c) 2025 RRST-NHK-Project
 SPDX-License-Identifier: MIT
 */
